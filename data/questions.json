@@ -1,0 +1,4 @@
+[
+  { "id": "q1", "text": "¿Cuál es la capital de Francia?", "choices": ["París","Madrid","Londres","Berlín"], "correct": "París" },
+  { "id": "q2", "text": "2 + 2 = ?", "choices": ["3","4","5"], "correct": "4" }
+]

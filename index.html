@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Exámenes de Certificación</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Exámenes de Certificación</h1></header>
+  <div id="status" class="hidden" aria-live="polite"></div>
+  <main>
+    <section id="login">
+      <h2>Acceso / Multiusuario</h2>
+      <input id="studentName" placeholder="Nombre del usuario">
+      <select id="roleSelect">
+        <option value="student">Alumno</option>
+        <option value="admin">Admin</option>
+      </select>
+      <input id="adminPassword" placeholder="Contraseña admin (solo admins)" type="password" class="hidden">
+      <button id="btnLogin">Iniciar sesión</button>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <h2>Panel</h2>
+      <div id="studentInfo"></div>
+      <button id="manageStudentsBtn">Gestionar alumnos</button>
+      <button id="manageQuestionsBtn">Banco de preguntas</button>
+      <button id="startExamBtn">Iniciar examen</button>
+    </section>
+
+    <section id="studentEditor" class="hidden">
+      <h2>Editor de Alumnos</h2>
+      <div id="studentsList"></div>
+      <input id="newStudentName" placeholder="Nombre nuevo alumno">
+      <button id="addStudentBtn">Agregar alumno</button>
+      <button id="saveStudentsBtn">Guardar cambios</button>
+    </section>
+
+    <section id="questionEditor" class="hidden">
+      <h2>Editor de Preguntas</h2>
+      <div id="questionsList"></div>
+      <input id="qId" placeholder="ID pregunta">
+      <input id="qText" placeholder="Texto de la pregunta">
+      <input id="qChoices" placeholder="Opciones (coma-separadas)">
+      <input id="qCorrect" placeholder="Respuesta correcta">
+      <button id="addQuestionBtn">Agregar/Actualizar</button>
+      <button id="saveQuestionsBtn">Guardar preguntas</button>
+    </section>
+
+    <section id="examSection" class="hidden">
+      <h2>Examen</h2>
+      <div id="timer">00:00</div>
+      <form id="examForm"></form>
+      <button id="submitExamBtn">Terminar y calificar</button>
+    </section>
+
+    <section id="resultSection" class="hidden">
+      <h2>Resultado</h2>
+      <div id="resultBox"></div>
+      <button id="genCertBtn">Generar certificado (HTML)</button>
+      <button id="genPdfBtn">Generar certificado (PDF)</button>
+    </section>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

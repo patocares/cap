@@ -1,0 +1,18 @@
+body{ font-family: Arial, sans-serif; margin:0; padding:0; background:#f6f7fb; color:#222 }
+header{ background:#2b6cb0; color:white; padding:12px 20px }
+main{ padding:20px }
+.hidden{ display:none }
+.question{ background:white; padding:12px; margin:8px 0; border-radius:6px }
+button{ margin:6px }
+#timer{ font-size:18px; background:#fff4, padding:6px; display:inline-block; margin-bottom:8px }
+
+/* Status message */
+#status{ position:fixed; top:64px; right:20px; background:#e6ffed; color:#064e2b; border:1px solid #b7f5c9; padding:10px 14px; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.08); z-index:9999 }
+#status.error{ background:#ffe6e6; color:#6b0000; border-color:#ffbcbc }
+#status.hidden{ display:none }
+
+/* Editor styles */
+#studentsList, #questionsList{ background:white; padding:8px; border-radius:6px; max-height:200px; overflow:auto; margin-bottom:8px }
+.student-item, .question-item{ padding:6px; border-bottom:1px solid #eee }
+.input-inline{ display:inline-block; margin-right:6px }
+#adminPassword.hidden{ display:none }
